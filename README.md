@@ -73,7 +73,7 @@ AeroSpace bindings (`~/.aerospace.toml`), with the Omarchy key they replace:
 
 | Keys | Action | Omarchy |
 | --- | --- | --- |
-| `Alt+1…9`, `Alt+0` | Go to workspace 1–10 | `Super+1…0` |
+| `Alt+1…9`, `Alt+0` | Go to workspace 1-10 | `Super+1…0` |
 | `Alt+Shift+1…0` | Move window to workspace (and follow it) | `Super+Shift+1…0` |
 | `Alt+H/J/K/L` | Focus left/down/up/right | `Super+arrows` |
 | `Alt+Shift+H/J/K/L` | Move window | `Super+Shift+arrows` |
